@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply min-h-screen bg-cover bg-center bg-no-repeat;
+    background-image: url('./hero-bg.png');
+  }
+}
+
